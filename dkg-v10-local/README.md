@@ -1,6 +1,6 @@
 # DKG V10 Local — OriginTrail DKG V10 in Docker (mock chain)
 
-Single local OriginTrail DKG V10 node (`@origintrail-official/dkg@10.0.27`) for development of
+Single local OriginTrail DKG V10 node (`@origintrail-official/dkg@10.1.4`) for development of
 the MFSSIA migration from DKG v8. It runs without a blockchain: the chain is mocked, so
 Working Memory (context graphs, knowledge assets, SPARQL) works, but publishing to
 Verifiable Memory does not.

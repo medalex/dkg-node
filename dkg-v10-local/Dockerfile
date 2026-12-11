@@ -1,7 +1,7 @@
 # Local OriginTrail DKG V10 node in mock-chain mode (no blockchain).
-FROM node:22-bookworm
+FROM node:22.23.5-bookworm
 
-ARG DKG_VERSION=10.0.27
+ARG DKG_VERSION=10.1.4
 RUN npm install -g @origintrail-official/dkg@${DKG_VERSION} \
  && npm cache clean --force
 
