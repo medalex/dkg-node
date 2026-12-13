@@ -9,7 +9,9 @@ mkdir -p "$DKG_HOME"
 if [ ! -f "$CONFIG" ]; then
   echo "[entrypoint] first start: dkg init"
   # init asks a few more questions (name, ...); an empty answer takes the default.
-  yes "" | dkg init --network testnet --store oxigraph --role edge
+  # The pipeline can fail after the config is saved (yes gets SIGPIPE, or the testnet
+  # faucet fails); a saved config is all the local node needs.
+  yes "" | dkg init --network testnet --store oxigraph --role edge || [ -f "$CONFIG" ]
 fi
 
 echo "[entrypoint] applying local settings to $CONFIG"
